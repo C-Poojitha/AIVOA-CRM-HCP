@@ -1,0 +1,10 @@
+fastapi==0.115.8
+uvicorn==0.34.0
+sqlalchemy==2.0.37
+pymysql==1.1.1
+pydantic==2.10.6
+langgraph==0.2.69
+langchain-core==0.3.33
+langchain-groq==0.2.4
+python-dotenv==1.0.1
+cryptography==44.0.0
