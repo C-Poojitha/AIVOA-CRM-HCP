@@ -6,7 +6,7 @@ A premium, glassmorphic CRM application designed for healthcare sales representa
 
 ## 🚀 Two-Way Workflow Architecture
 
-The application supports two unified workflows for logging healthcare professional (HCP) interactions:
+The application supports two unified workflows for logging healthcare professional (HCP) interactions:-
 
 ```
           [Structured Form Pathway]              [AI Assistant Chat Pathway]
